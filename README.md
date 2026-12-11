@@ -1,9 +1,10 @@
 # 🎄 Advent of Code (2026)
 
-Solutions for [Advent of Code](https://adventofcode.com/) in [Kotlin](https://www.kotlinlang.org/) for days 1, 2, 4 and 5 (day 3 has nothing)
-Some code came from overseas, but it was fun learning lol
+Solutions for [Advent of Code](https://adventofcode.com/) in [Kotlin](https://www.kotlinlang.org/) for days 1, 2, 4 and 5 (day 3 has no code)
 
-To run yourself, you can provide inputs inside `./app/src/main/resources/inputs` [(folder)](./app/src/main/resources/inputs) and name the files as `<day number>.txt` (e.g `1.txt` for day one).
+To run yourself, you can provide inputs inside `./app/src/main/resources/inputs` [(folder)](./app/src/main/resources/inputs) and name the files as `<day number>.txt` (e.g `1.txt` for day one)
+
+Some code came from overseas, but it was fun learning lol
 
 ## Benchmarks
 
